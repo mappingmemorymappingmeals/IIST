@@ -21,7 +21,7 @@
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
-<header class="site-head">
+<header class="site-head on-dark">
   <div class="wrap">
     <a class="brand notranslate" translate="no" href="index.html" aria-label="Mapping Memory, Mapping Meals, home">
       <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><path d="M9.5 9.5c0-1.4 1.1-2.5 2.5-2.5s2.5 1.1 2.5 2.5S13.4 12 12 12"/></svg>
@@ -123,31 +123,60 @@
 </div>
 <main id="main">
 
-<section class="hero"><div class="wrap">
-  <div>
-    <p class="notice"><span class="num">18&ndash;20 Dec 2026</span><span>The project is being presented at DHARTI 2026, KIIT Bhubaneswar. <a href="academia.html">Conference details</a></span></p>
-    <p class="acc"><b>No. 001</b>West Bengal foodways archive</p>
-    <h1 data-type><span class="notranslate" translate="no">Mapping Memory,</span><span class="line2 notranslate" translate="no">Mapping Meals</span></h1>
-    <p class="scripts notranslate" translate="no"><span lang="bn">আদিবাসী রন্ধনপ্রণালীর ডিজিটাল সংরক্ষণ</span><br><span lang="hi">आदिवासी खाद्य विरासत का डिजिटल अभिलेखागार</span></p>
-    <p class="lede">An open archive of the foods that West Bengal's tribal and indigenous communities cook, ferment, forage and remember. It follows the Santal, Toto, Rajbanshi, Mech, Lodha, Rabha, Garo and other communities, and every entry sits on a deep map you can explore.</p>
-    <div class="actions">
-      <a class="btn primary" href="archive.html">Open the Deep Map <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
-      <a class="btn" href="about.html">How the archive was built</a>
+<section class="hero-old" id="hero">
+  <div class="hero-bg" aria-hidden="true"></div>
+  <div class="hero-map-lines" aria-hidden="true">
+    <svg viewBox="0 0 1200 700" preserveAspectRatio="xMidYMid slice">
+      <path class="map-path" d="M0,350 Q150,200 300,350 T600,350 T900,350 T1200,350"/>
+      <path class="map-path" d="M200,0 Q350,150 300,350 Q250,500 400,600 Q550,700 700,600"/>
+      <path class="map-path" d="M0,100 Q200,300 400,200 Q600,100 800,300 Q1000,500 1200,400"/>
+      <circle cx="300" cy="350" r="6" fill="rgba(193,68,14,0.4)" class="map-path"/>
+      <circle cx="600" cy="280" r="5" fill="rgba(212,168,67,0.4)" class="map-path"/>
+      <circle cx="800" cy="380" r="6" fill="rgba(193,68,14,0.3)" class="map-path"/>
+    </svg>
+  </div>
+  <span class="particle" aria-hidden="true" style="left:8%;top:62%;animation-duration:12s;animation-delay:0s;font-size:1.4rem">🍃</span>
+  <span class="particle" aria-hidden="true" style="left:15%;top:48%;animation-duration:9s;animation-delay:2s;font-size:1.2rem">🌾</span>
+  <span class="particle" aria-hidden="true" style="left:78%;top:52%;animation-duration:14s;animation-delay:1s;font-size:1.3rem">🫙</span>
+  <span class="particle" aria-hidden="true" style="left:85%;top:58%;animation-duration:10s;animation-delay:3s;font-size:1.1rem">🌿</span>
+  <span class="particle" aria-hidden="true" style="left:92%;top:44%;animation-duration:11s;animation-delay:0.5s;font-size:1.5rem">🍂</span>
+  <span class="particle" aria-hidden="true" style="left:3%;top:55%;animation-duration:13s;animation-delay:4s;font-size:1.2rem">🥬</span>
+  <div class="hero-content">
+    <a class="hero-news" href="academia.html"><span class="hero-news-tag">New</span><span>18&ndash;20 Dec 2026 · Presenting at DHARTI 2026, KIIT Bhubaneswar</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
+    <div class="hero-badge">India's very first attempt to digitise indigenous communities' food culture, foodways and heritage</div>
+    <h1 class="hero-title" data-type><em class="notranslate" translate="no">Mapping Memory,</em><br><span class="notranslate" translate="no">Mapping Meals</span></h1>
+    <p class="hero-subtitle notranslate" translate="no"><span lang="bn">আদিবাসী রন্ধনপ্রণালীর ডিজিটাল সংরক্ষণ</span> | <span lang="hi">आदिवासी खाद्य विरासत का डिजिटल अभिलेखागार</span></p>
+    <p class="hero-desc">An open archive of the foods that West Bengal's tribal and indigenous communities cook, ferment, forage and remember: the Santal, Toto, Rajbanshi, Mech, Lodha, Rabha, Garo and beyond.</p>
+    <div class="hero-stats">
+      <div class="hero-stat"><span class="stat-num" data-count="100">100</span><span class="stat-label">Food entries</span></div>
+      <div class="hero-stat"><span class="stat-num" data-count="7" data-suffix="+">7+</span><span class="stat-label">Communities</span></div>
+      <div class="hero-stat"><span class="stat-num" data-count="10">10</span><span class="stat-label">Districts</span></div>
+      <div class="hero-stat"><span class="stat-num" data-count="154">154</span><span class="stat-label">Video recipes</span></div>
+    </div>
+    <div class="hero-ctas">
+      <a class="hbtn-primary" href="archive.html">Explore the archive <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
+      <a class="hbtn-outline" href="about.html">Learn more</a>
+      <a class="hbtn-outline" href="https://forms.gle/c7zhZksCvrDCFMTb7" target="_blank" rel="noopener">Contribute</a>
     </div>
   </div>
-  <figure class="plate rise">
-    <img src="deep-map-plate.jpg" width="1440" height="993" alt="The Deep Map at its West Bengal view, with medallions grouping places in the north and south of the state">
-    <figcaption><span class="num">Plate 1</span><span>The Deep Map at its West Bengal view. Each medallion gathers nearby places; its number counts the food traditions recorded there.</span></figcaption>
-  </figure>
-</div></section>
+  <a class="hero-scroll" href="#deepmap">Scroll</a>
+</section>
 
-<section aria-label="The archive in numbers"><div class="wrap">
-  <div class="stats">
-    <div class="stat"><span class="v" data-count="100">100</span><span class="l">food traditions</span></div>
-    <div class="stat"><span class="v" data-count="97">97</span><span class="l">placed on the map</span></div>
-    <div class="stat"><span class="v" data-count="7" data-suffix="+">7+</span><span class="l">communities</span></div>
-    <div class="stat"><span class="v" data-count="10">10</span><span class="l">districts</span></div>
-    <div class="stat"><span class="v" data-count="154">154</span><span class="l">recipe videos</span></div>
+<section class="block" id="deepmap"><div class="wrap">
+  <div class="split" style="align-items:center">
+    <div>
+      <p class="acc"><b>No. 001</b>The Deep Map</p>
+      <h2 data-type>Every entry sits on a map</h2>
+      <p class="lede" style="margin-top:16px">100 food traditions, 97 of them placed on an interactive 3D map of West Bengal. Open a place to read its foods across fourteen layers, or listen to a narrated Talking Tour.</p>
+      <div class="actions">
+        <a class="btn primary" href="archive.html">Open the Deep Map <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
+        <a class="btn" href="user-manual.html">Read the user manual</a>
+      </div>
+    </div>
+    <figure class="plate rise">
+      <img src="deep-map-plate.jpg" width="1440" height="993" alt="The Deep Map at its West Bengal view, with medallions grouping places in the north and south of the state" loading="lazy">
+      <figcaption><span class="num">Plate 1</span><span>The Deep Map at its West Bengal view. Each medallion gathers nearby places; its number counts the food traditions recorded there.</span></figcaption>
+    </figure>
   </div>
 </div></section>
 
@@ -255,6 +284,7 @@
         <ul>
           <li><a href="https://github.com/mappingmemorymappingmeals/iist" target="_blank" rel="noopener">GitHub repository</a></li>
           <li><a href="https://zenodo.org/records/23677008" target="_blank" rel="noopener">Software release on Zenodo</a></li>
+          <li><a href="cite.html#third-party">Third-party credits</a></li>
           <li><a href="sustainability.html">Sustainability</a></li>
           <li><a href="license.html">License and ethics</a></li>
           <li><a href="faq.html">FAQ</a></li>

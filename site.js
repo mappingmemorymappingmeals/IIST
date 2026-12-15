@@ -403,12 +403,22 @@
     }, { rootMargin: "-30% 0px -60% 0px" });
     Object.keys(map).forEach(function (id) { var s = document.getElementById(id); if (s) io.observe(s); });
   }
+  /* header turns dark while a dark band sits under it */
+  function initDarkHead() {
+    var head = $(".site-head"), band = $(".hero-old, .dark-band");
+    if (!head || !band) return;
+    var ticking = false;
+    function check() { ticking = false; var r = band.getBoundingClientRect(); head.classList.toggle("on-dark", r.bottom > head.offsetHeight); }
+    window.addEventListener("scroll", function () { if (!ticking) { ticking = true; requestAnimationFrame(check); } }, { passive: true });
+    window.addEventListener("resize", check);
+    check();
+  }
   function initYear() { $$("[data-year]").forEach(function (e) { e.textContent = new Date().getFullYear(); }); }
 
   function boot() {
     clearTimeout(window.__mmSafety);
     apply();
-    initNav(); initReadPanel(); initLang(); initTabs(); initCopy(); initVideos(); initToc(); initYear();
+    initNav(); initReadPanel(); initLang(); initTabs(); initCopy(); initVideos(); initToc(); initYear(); initDarkHead();
     initMotion(); initCounters();
   }
   if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", boot); else boot();

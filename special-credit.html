@@ -21,7 +21,7 @@
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
-<header class="site-head">
+<header class="site-head on-dark">
   <div class="wrap">
     <a class="brand notranslate" translate="no" href="index.html" aria-label="Mapping Memory, Mapping Meals, home">
       <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><path d="M9.5 9.5c0-1.4 1.1-2.5 2.5-2.5s2.5 1.1 2.5 2.5S13.4 12 12 12"/></svg>
@@ -122,7 +122,21 @@
   <button type="button" class="btn sm reset" id="readReset">Reset to defaults</button>
 </div>
 <main id="main">
-<header class="page-head"><div class="wrap">
+<header class="page-head dark-band">
+  <div class="hero-bg" aria-hidden="true"></div>
+  <div class="hero-map-lines" aria-hidden="true"><svg viewBox="0 0 1200 700" preserveAspectRatio="xMidYMid slice">
+    <path class="map-path" d="M0,350 Q150,200 300,350 T600,350 T900,350 T1200,350"/>
+    <path class="map-path" d="M200,0 Q350,150 300,350 Q250,500 400,600 Q550,700 700,600"/>
+    <path class="map-path" d="M0,100 Q200,300 400,200 Q600,100 800,300 Q1000,500 1200,400"/>
+    <circle cx="300" cy="350" r="6" fill="rgba(193,68,14,0.4)" class="map-path"/>
+    <circle cx="600" cy="280" r="5" fill="rgba(212,168,67,0.4)" class="map-path"/>
+    <circle cx="800" cy="380" r="6" fill="rgba(193,68,14,0.3)" class="map-path"/>
+  </svg></div>
+  <span class="particle" aria-hidden="true" style="left:72%;top:70%;animation-duration:12s;animation-delay:0s;font-size:1.3rem">🍃</span>
+  <span class="particle" aria-hidden="true" style="left:84%;top:80%;animation-duration:10s;animation-delay:2s;font-size:1.1rem">🌾</span>
+  <span class="particle" aria-hidden="true" style="left:93%;top:64%;animation-duration:14s;animation-delay:1s;font-size:1.2rem">🍂</span>
+  <span class="particle" aria-hidden="true" style="left:4%;top:85%;animation-duration:13s;animation-delay:3s;font-size:1.1rem">🌿</span>
+  <div class="wrap">
   <nav class="crumbs" aria-label="Breadcrumb"><a href="index.html">Home</a><span aria-hidden="true">/</span><span>Project</span><span aria-hidden="true">/</span><span>Special credit</span></nav>
   <h1 data-type>Special credit</h1>
   <p class="lede">Chef Joseph Rozario, whose cookbook made the North Bengal layer of this archive possible.</p>
@@ -188,6 +202,7 @@
         <ul>
           <li><a href="https://github.com/mappingmemorymappingmeals/iist" target="_blank" rel="noopener">GitHub repository</a></li>
           <li><a href="https://zenodo.org/records/23677008" target="_blank" rel="noopener">Software release on Zenodo</a></li>
+          <li><a href="cite.html#third-party">Third-party credits</a></li>
           <li><a href="sustainability.html">Sustainability</a></li>
           <li><a href="license.html">License and ethics</a></li>
           <li><a href="faq.html">FAQ</a></li>
