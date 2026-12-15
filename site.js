@@ -23,7 +23,7 @@
     document.head.appendChild(l);
   }
   function apply() {
-    var theme = prefs.theme || "auto";
+    var theme = prefs.theme || "light";
     var dark = theme === "dark" || (theme === "auto" && darkQuery && darkQuery.matches);
     d.dataset.theme = dark ? "dark" : "light";
     d.style.setProperty("--scale", prefs.scale || 1);
@@ -34,14 +34,14 @@
     if (prefs.underline) d.dataset.underline = "on"; else delete d.dataset.underline;
     syncPanel();
   }
-  if (darkQuery && darkQuery.addEventListener) darkQuery.addEventListener("change", function () { if ((prefs.theme || "auto") === "auto") apply(); });
+  if (darkQuery && darkQuery.addEventListener) darkQuery.addEventListener("change", function () { if ((prefs.theme || "light") === "auto") apply(); });
 
   function syncPanel() {
     var p = $("#readPanel"); if (!p) return;
     var scale = prefs.scale || 1;
     var pct = $("#sizePct", p); if (pct) pct.textContent = Math.round(scale * 100) + "%";
     $$("[data-size]", p).forEach(function (b) { b.setAttribute("aria-pressed", String(+b.dataset.size === scale)); });
-    $$("[data-theme-set]", p).forEach(function (b) { b.setAttribute("aria-pressed", String(b.dataset.themeSet === (prefs.theme || "auto"))); });
+    $$("[data-theme-set]", p).forEach(function (b) { b.setAttribute("aria-pressed", String(b.dataset.themeSet === (prefs.theme || "light"))); });
     $$("[data-pref]", p).forEach(function (s) {
       var k = s.dataset.pref;
       var on = k === "motion" ? !!(prefs.motion || osReduce) : !!prefs[k];
