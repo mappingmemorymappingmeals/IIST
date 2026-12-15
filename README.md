@@ -8,6 +8,10 @@ A community digital humanities archive preserving the endangered food culture an
 
 🗺 **Interactive Archive Map:** https://mappingmemorymappingmeals.github.io/IIST/map.html
 
+📖 **User manual for the map:** https://mappingmemorymappingmeals.github.io/IIST/user-manual.html
+
+📦 **Official software release (Zenodo):** https://zenodo.org/records/23677008
+
 ---
 
 ## About the Project
@@ -15,7 +19,7 @@ A community digital humanities archive preserving the endangered food culture an
 Mapping Memory, Mapping Meals is India's first community digital humanities project dedicated exclusively to preserving the endangered food culture and culinary heritage of West Bengal's indigenous communities. The project was conceived and executed during a summer research internship at the **Department of Humanities and Social Sciences (HSS), Indian Institute of Space Science and Technology (IIST), Thiruvananthapuram, Kerala**.
 
 ### Key Statistics
-- **97** geocoded food entries
+- **100** food entries, **97** of them geocoded on the Deep Map
 - **7+** indigenous communities documented
 - **10** districts covered across West Bengal
 - **154** recipe videos in the Tribe Family Cooking dataset
@@ -34,7 +38,9 @@ We are always looking for cookbooks, family and community recipes, food memories
 
 ## Academic Recognition
 
-📍 **Accepted** — Academic Conference & World Folklore Day Celebration 2026, Centre for Folk Culture Studies (CFCS), University of Hyderabad — *"Researching and Reactivating Folklore: Tradition in a Changing World"* — August 20–23, 2026
+📍 **Abstract selected for a long presentation** — DHARTI 2026 Biennial Conference, *"Decolonising the Digital: Social Justice, Inclusion, and Equitable Knowledge Production"*, KIIT Deemed to be University, Bhubaneswar, Odisha — December 18–20, 2026
+
+📍 **Presented** — Academic Conference & World Folklore Day Celebration 2026, Centre for Folk Culture Studies (CFCS), University of Hyderabad — *"Researching and Reactivating Folklore: Tradition in a Changing World"* — August 20–23, 2026
 
 ## Sustainability
 
