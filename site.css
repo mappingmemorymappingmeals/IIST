@@ -729,3 +729,40 @@ html[data-contrast="high"] .hero-old .hero-desc, html[data-contrast="high"] .her
 html[data-motion="reduce"] .dark-band .particle { display: none; }
 html[data-motion="reduce"] .dark-band .map-path { stroke-dashoffset: 0; }
 @media (max-width: 640px) { .page-head.dark-band { padding: 56px 0 48px; } }
+
+
+/* ---------------------------------------------------------------- tribal art of West Bengal (decorative layer) */
+.art-layer { position: fixed; inset: 0; z-index: -1; pointer-events: none; overflow: hidden; }
+.art { position: absolute; display: block; opacity: 0.2; }
+.art svg { width: 100%; height: 100%; display: block; overflow: visible; }
+.art-chhau { width: 240px; height: 240px; right: -84px; top: 38%; transform-origin: 50% 90%; animation: art-sway 9s ease-in-out infinite alternate; }
+.art-coil { width: 280px; height: 280px; left: -120px; top: 22%; animation: art-spin 140s linear infinite; }
+.art-dokra { width: 220px; height: 220px; left: -96px; bottom: 2%; animation: art-bob 5.5s ease-in-out infinite; }
+.art-santal { width: 300px; height: 300px; right: -110px; bottom: -110px; animation: art-spin-rev 200s linear infinite, art-breathe 8s ease-in-out infinite; }
+html[data-theme="dark"] .art { opacity: 0.14; }
+
+.art-ribbon { position: relative; height: 22px; overflow: hidden; background: #EFE3CF; }
+.art-ribbon > span { position: absolute; inset: 0 auto 0 0; width: 200%; background-repeat: repeat-x; background-size: auto 100%; animation: art-drift 90s linear infinite; }
+.art-ribbon-santal > span { background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='96' height='40' viewBox='0 0 96 40'%3E%3Crect width='96' height='40' fill='%23EFE3CF'/%3E%3Crect width='96' height='6' fill='%23A8432A'/%3E%3Crect y='6' width='96' height='1.5' fill='%231F1A17'/%3E%3Cpath d='M0 7.5 L12 19 L24 7.5 Z' fill='%23A8432A'/%3E%3Cpath d='M24 7.5 L36 19 L48 7.5 Z' fill='%231F1A17'/%3E%3Cpath d='M48 7.5 L60 19 L72 7.5 Z' fill='%23A8432A'/%3E%3Cpath d='M72 7.5 L84 19 L96 7.5 Z' fill='%231F1A17'/%3E%3Crect y='21' width='96' height='8' fill='%23D39B37'/%3E%3Cpath d='M24 21 L28 25 L24 29 L20 25 Z M72 21 L76 25 L72 29 L68 25 Z' fill='%231F1A17'/%3E%3Ccircle cx='0' cy='25' r='1.8' fill='%23EFE3CF'/%3E%3Ccircle cx='48' cy='25' r='1.8' fill='%23EFE3CF'/%3E%3Ccircle cx='96' cy='25' r='1.8' fill='%23EFE3CF'/%3E%3Crect y='29' width='96' height='1.5' fill='%231F1A17'/%3E%3Crect y='30.5' width='96' height='9.5' fill='%234F7A3A'/%3E%3Cpolyline points='0,38 12,32.5 24,38 36,32.5 48,38 60,32.5 72,38 84,32.5 96,38' fill='none' stroke='%23EFE3CF' stroke-width='1.6'/%3E%3C/svg%3E"); }
+.art-ribbon-mech { height: 18px; background: #2F5D3A; }
+.art-ribbon-mech > span { background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='72' height='32' viewBox='0 0 72 32'%3E%3Crect width='72' height='32' fill='%232F5D3A'/%3E%3Crect width='72' height='3' fill='%23E2B33C'/%3E%3Crect y='29' width='72' height='3' fill='%23E2B33C'/%3E%3Cpath d='M36 5 L48 16 L36 27 L24 16 Z' fill='%23E2B33C'/%3E%3Cpath d='M36 9 L44 16 L36 23 L28 16 Z' fill='%23B4362A'/%3E%3Cpath d='M36 13 L39 16 L36 19 L33 16 Z' fill='%231F1A17'/%3E%3Cpath d='M0 9 L6 16 L0 23 Z M72 9 L66 16 L72 23 Z' fill='%23B4362A'/%3E%3Cpath d='M12 12 L16 16 L12 20 L8 16 Z M60 12 L64 16 L60 20 L56 16 Z' fill='%23E9DFC9'/%3E%3C/svg%3E"); animation-direction: reverse; animation-duration: 120s; }
+.art-ribbon:hover > span { animation-play-state: paused; }
+.art-note { flex-basis: 100%; font-size: 0.8125rem; color: var(--ink-3); }
+.art-note a { color: var(--ink-2); }
+
+@keyframes art-spin { to { transform: rotate(360deg); } }
+@keyframes art-spin-rev { to { rotate: -360deg; } }
+@keyframes art-breathe { 0%, 100% { scale: 1; } 50% { scale: 1.04; } }
+@keyframes art-sway { from { transform: rotate(-4deg); } to { transform: rotate(4deg); } }
+@keyframes art-bob { 0%, 100% { transform: translateY(0) rotate(0deg); } 50% { transform: translateY(-10px) rotate(-1.5deg); } }
+@keyframes art-drift { to { transform: translateX(-50%); } }
+
+html[data-motion="reduce"] .art, html[data-motion="reduce"] .art-ribbon > span { animation: none !important; }
+html[data-contrast="high"] .art-layer { display: none; }
+@media (max-width: 900px) {
+  .art { opacity: 0.12; }
+  .art-chhau, .art-dokra { display: none; }
+  .art-coil { width: 180px; height: 180px; left: -100px; }
+  .art-santal { width: 200px; height: 200px; right: -90px; bottom: -90px; }
+}
+@media print { .art-layer, .art-ribbon { display: none !important; } }

@@ -423,3 +423,96 @@
   }
   if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", boot); else boot();
 })();
+
+/* Tribal art of West Bengal: original motifs drawn for this site, after
+   Santal wall painting, Dokra metal casting (Bankura), Purulia Chhau masks,
+   Sabai grass weaving (Jhargram) and Mech dokhona weaving. Decorative only. */
+(function () {
+  "use strict";
+  if (document.body && document.body.classList.contains("no-art")) return;
+  var NS = "http://www.w3.org/2000/svg";
+
+  function coil() {
+    var c = ["#C9A24A", "#B23A2E", "#3E7B45", "#C9A24A", "#2F5D8A"], s = "";
+    for (var r = 12, i = 0; r <= 92; r += 8, i++) s += '<circle cx="100" cy="100" r="' + r + '" fill="none" stroke="' + c[i % c.length] + '" stroke-width="5.5" stroke-dasharray="11 5" stroke-linecap="round"/>';
+    return '<svg viewBox="0 0 200 200">' + s + '<circle cx="100" cy="100" r="5" fill="#B23A2E"/></svg>';
+  }
+  function chhau() {
+    var f = "", cx = 100, cy = 104;
+    for (var i = 0; i <= 10; i++) {
+      var a = (200 + i * 14) * Math.PI / 180, x = cx + 74 * Math.cos(a), y = cy + 74 * Math.sin(a);
+      f += '<line x1="' + cx + '" y1="' + cy + '" x2="' + x.toFixed(1) + '" y2="' + y.toFixed(1) + '" stroke="#2E8B57" stroke-width="2"/>' +
+           '<circle cx="' + x.toFixed(1) + '" cy="' + y.toFixed(1) + '" r="10" fill="#1F5FAE"/><circle cx="' + x.toFixed(1) + '" cy="' + y.toFixed(1) + '" r="6" fill="#2E8B57"/><circle cx="' + x.toFixed(1) + '" cy="' + y.toFixed(1) + '" r="2.6" fill="#F2B705"/>';
+    }
+    return '<svg viewBox="0 0 200 200">' + f +
+      '<path d="M48 104 A52 40 0 0 1 152 104" fill="none" stroke="#F2B705" stroke-width="12"/>' +
+      '<path d="M50 104 A52 40 0 0 1 150 104" fill="none" stroke="#C8281E" stroke-width="3" stroke-dasharray="3 5"/>' +
+      '<ellipse cx="100" cy="132" rx="44" ry="52" fill="#F0B429" stroke="#7A1F12" stroke-width="3"/>' +
+      '<path d="M100 92 l-6 18 h12 z" fill="#C8281E"/>' +
+      '<path d="M66 118 q14 -12 28 -2" fill="none" stroke="#1A120D" stroke-width="5" stroke-linecap="round"/><path d="M134 118 q-14 -12 -28 -2" fill="none" stroke="#1A120D" stroke-width="5" stroke-linecap="round"/>' +
+      '<path d="M68 128 q12 -9 24 0 q-12 9 -24 0z" fill="#fff" stroke="#1A120D" stroke-width="2"/><circle cx="80" cy="128" r="4" fill="#1A120D"/>' +
+      '<path d="M108 128 q12 -9 24 0 q-12 9 -24 0z" fill="#fff" stroke="#1A120D" stroke-width="2"/><circle cx="120" cy="128" r="4" fill="#1A120D"/>' +
+      '<circle cx="72" cy="150" r="7" fill="#E0603A" opacity=".55"/><circle cx="128" cy="150" r="7" fill="#E0603A" opacity=".55"/>' +
+      '<path d="M78 158 q11 -9 22 0 q11 -9 22 0 q-6 10 -22 4 q-16 6 -22 -4z" fill="#1A120D"/>' +
+      '<path d="M90 170 q10 7 20 0" fill="#C8281E" stroke="#C8281E" stroke-width="4" stroke-linecap="round"/>' +
+      '<circle cx="54" cy="138" r="6" fill="#F2B705" stroke="#7A1F12" stroke-width="2"/><circle cx="146" cy="138" r="6" fill="#F2B705" stroke="#7A1F12" stroke-width="2"/></svg>';
+  }
+  function dokra() {
+    var dots = "";
+    for (var x = 70; x <= 140; x += 9) for (var y = 98; y <= 120; y += 9) dots += '<circle cx="' + x + '" cy="' + y + '" r="3" fill="none" stroke="#6E4E16" stroke-width="1.4"/>';
+    return '<svg viewBox="0 0 200 200">' +
+      '<path d="M54 112 C36 106 30 122 40 132 C48 140 38 150 32 144" fill="none" stroke="#B8862B" stroke-width="6" stroke-linecap="round"/>' +
+      '<rect x="62" y="122" width="8" height="46" rx="3" fill="#A97A24"/><rect x="76" y="122" width="8" height="46" rx="3" fill="#B8862B"/>' +
+      '<rect x="124" y="122" width="8" height="46" rx="3" fill="#A97A24"/><rect x="138" y="122" width="8" height="46" rx="3" fill="#B8862B"/>' +
+      '<path d="M52 118 C50 98 68 90 94 90 L128 90 C138 90 144 84 146 74 L148 50 C148 42 156 38 162 42 L178 58 C182 64 178 70 172 70 L162 70 L160 96 C160 114 150 124 136 126 L66 126 C58 126 52 124 52 118 Z" fill="#C9962F" stroke="#6E4E16" stroke-width="2.5"/>' +
+      '<path d="M150 46 l-4 -12 l9 8 z M158 42 l0 -12 l6 10 z" fill="#B8862B" stroke="#6E4E16" stroke-width="1.5"/>' +
+      '<path d="M146 56 l-8 4 l7 4 l-8 4 l7 4 l-8 4 l7 4" fill="none" stroke="#6E4E16" stroke-width="2"/>' +
+      '<circle cx="164" cy="52" r="3" fill="#2A1B0A"/>' + dots +
+      '<path d="M84 90 q22 -10 44 0" fill="none" stroke="#6E4E16" stroke-width="2" stroke-dasharray="2 4"/></svg>';
+  }
+  function santal() {
+    var p = "", cols = ["#A8432A", "#1F1A17"];
+    for (var i = 0; i < 12; i++) p += '<ellipse cx="100" cy="46" rx="11" ry="30" fill="' + cols[i % 2] + '" transform="rotate(' + (i * 30) + ' 100 100)"/>';
+    var dots = "";
+    for (var j = 0; j < 24; j++) { var a = j * 15 * Math.PI / 180; dots += '<circle cx="' + (100 + 94 * Math.cos(a)).toFixed(1) + '" cy="' + (100 + 94 * Math.sin(a)).toFixed(1) + '" r="3" fill="#3E7B45"/>'; }
+    return '<svg viewBox="0 0 200 200">' + dots + '<circle cx="100" cy="100" r="84" fill="none" stroke="#D39B37" stroke-width="4"/>' + p +
+      '<circle cx="100" cy="100" r="34" fill="#EFE3CF" stroke="#1F1A17" stroke-width="3"/>' +
+      '<circle cx="100" cy="100" r="22" fill="#D39B37"/><circle cx="100" cy="100" r="8" fill="#A8432A"/>' +
+      '<circle cx="100" cy="84" r="2.5" fill="#1F1A17"/><circle cx="100" cy="116" r="2.5" fill="#1F1A17"/><circle cx="84" cy="100" r="2.5" fill="#1F1A17"/><circle cx="116" cy="100" r="2.5" fill="#1F1A17"/></svg>';
+  }
+
+  function add() {
+    var layer = document.createElement("div");
+    layer.className = "art-layer";
+    layer.setAttribute("aria-hidden", "true");
+    layer.innerHTML =
+      '<span class="art art-chhau" title="Purulia Chhau mask">' + chhau() + '</span>' +
+      '<span class="art art-coil" title="Sabai grass coil, Jhargram">' + coil() + '</span>' +
+      '<span class="art art-dokra" title="Dokra horse, Bankura">' + dokra() + '</span>' +
+      '<span class="art art-santal" title="Santal wall-painting medallion">' + santal() + '</span>';
+    document.body.insertBefore(layer, document.body.firstChild);
+
+    var band = document.querySelector(".hero-old, .page-head.dark-band, main > .dark-band");
+    if (band) {
+      var r1 = document.createElement("div");
+      r1.className = "art-ribbon art-ribbon-santal"; r1.setAttribute("aria-hidden", "true");
+      r1.innerHTML = "<span></span>";
+      band.parentNode.insertBefore(r1, band.nextSibling);
+    }
+    var foot = document.querySelector(".site-foot");
+    if (foot) {
+      var r2 = document.createElement("div");
+      r2.className = "art-ribbon art-ribbon-mech"; r2.setAttribute("aria-hidden", "true");
+      r2.innerHTML = "<span></span>";
+      foot.parentNode.insertBefore(r2, foot);
+      var bottom = foot.querySelector(".foot-bottom");
+      if (bottom) {
+        var note = document.createElement("span");
+        note.className = "art-note";
+        note.innerHTML = 'Background art drawn for this site after West Bengal’s Santal wall painting, Dokra metal craft of Bankura, Purulia Chhau masks, Sabai grass weaving of Jhargram and Mech dokhona weaving. <a href="cite.html#third-party">Credits</a>';
+        bottom.appendChild(note);
+      }
+    }
+  }
+  if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", add); else add();
+})();
