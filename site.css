@@ -536,6 +536,10 @@ html[data-motion="reduce"]::view-transition-old(root), html[data-motion="reduce"
 @media (prefers-reduced-motion: reduce) { @view-transition { navigation: none; } }
 
 /* ---------------------------------------------------------------- responsive */
+@media (max-width: 1480px) {
+  .tool .lbl { display: none; }
+  .tool { padding: 0 8px; }
+}
 @media (max-width: 1180px) {
   .nav { display: none; }
   .burger { display: inline-flex; }
